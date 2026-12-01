@@ -1,0 +1,26 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retailx-data-platform"
+version = "0.1.0"
+description = "End-to-end retail data engineering platform"
+requires-python = ">=3.12,<3.13"
+
+[tool.setuptools]
+package-dir = {"" = "ingestion/src"}
+
+[tool.setuptools.packages.find]
+where = ["ingestion/src"]
+include = ["retailx_ingestion*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["ingestion/src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+

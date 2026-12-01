@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment and credentials
+.env
+*.pem
+*.key
+credentials/
+secrets/
+
+# Data files
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+*.csv
+*.parquet
+
+# Logs
+logs/
+*.log
+
+# Mac
+.DS_Store
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup

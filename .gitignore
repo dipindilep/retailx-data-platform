@@ -30,3 +30,8 @@ logs/
 .terraform/
 *.tfstate
 *.tfstate.backup
+
+# Python packaging
+*.egg-info/
+build/
+dist/

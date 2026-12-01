@@ -1,9 +1,0 @@
-README.md
-pyproject.toml
-ingestion/src/retailx_data_platform.egg-info/PKG-INFO
-ingestion/src/retailx_data_platform.egg-info/SOURCES.txt
-ingestion/src/retailx_data_platform.egg-info/dependency_links.txt
-ingestion/src/retailx_data_platform.egg-info/top_level.txt
-ingestion/src/retailx_ingestion/__init__.py
-ingestion/src/retailx_ingestion/connectors/__init__.py
-ingestion/src/retailx_ingestion/validators/__init__.py

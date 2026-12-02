@@ -11,13 +11,11 @@ __pycache__/
 credentials/
 secrets/
 
-# Data files
+# Generated data
 data/raw/
 data/bronze/
 data/silver/
 data/gold/
-*.csv
-*.parquet
 
 # Logs
 logs/
@@ -30,14 +28,6 @@ logs/
 .terraform/
 *.tfstate
 *.tfstate.backup
-
-# Python packaging
-*.egg-info/
-build/
-dist/
-
-# macOS
-.DS_Store
 
 # Python packaging
 *.egg-info/
